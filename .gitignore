@@ -1,0 +1,26 @@
+# Flutter
+build/
+.dart_tool/
+.packages
+.pub-cache/
+.idea/
+.vscode/
+
+# Android
+android/app/google-services.json
+android/key.properties
+*.keystore
+*.jks
+
+# iOS
+ios/Runner/GoogleService-Info.plist
+
+# Environment files
+.env
+*.env
+
+# Logs
+*.log
+
+# Generated files
+pubspec.lock
